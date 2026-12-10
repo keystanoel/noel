@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 .company-logo{display:block;object-fit:contain;flex:0 0 auto}.easytech-logo{width:82px;height:36px;padding:3px 5px;background:#05070b;border-radius:5px;}
+
+.keh-logo{width:42px;height:42px;padding:2px;background:#fff;border-radius:6px;}
