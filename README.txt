@@ -4,7 +4,7 @@ Files:
 - index.html: website structure and content
 - styles.css: responsive styling
 - script.js: mobile navigation and current year
-- assets/Noel-Owen-Kakhobwe-LinkedIn-Profile.pdf: uploaded LinkedIn profile PDF
+- assets/images
 
 Deploy:
 1. Upload the contents of this folder to the root of your GitHub Pages repository.
