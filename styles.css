@@ -23,3 +23,17 @@
 @media(max-width:600px){
   .company-logo,.company-logo-link,.company-logo-link .company-logo{width:36px;height:36px;max-width:36px;max-height:36px;flex-basis:36px}
 }
+
+
+/* Resume download links */
+.nav-resume{color:#c6f36b!important;text-decoration:none;font-size:12px;letter-spacing:.04em;border:1px solid rgba(198,243,107,.45);padding:12px 15px;transition:.2s}
+.nav-resume:hover{background:rgba(198,243,107,.1)}
+.nav-resume span{margin-left:8px}
+.resume-download{border-color:rgba(255,255,255,.2)}
+.footer-resume{background:#101827;color:#f5f7fa;border:1px solid #101827}
+.footer-resume span{color:#c6f36b}
+@media(max-width:650px){
+  .nav .nav-resume{padding:10px 13px}
+  .hero-actions .resume-download{width:auto}
+  .footer-resume{display:inline-flex}
+}
