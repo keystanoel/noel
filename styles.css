@@ -14,3 +14,12 @@
 .education-detail h3,.education-detail p,.education-detail strong,.education-detail small{overflow-wrap:anywhere;word-break:normal}
 .education-detail strong,.education-detail small{display:block;line-height:1.45}
 @media(max-width:600px){.education-detail{gap:10px}.must-logo{width:36px;height:36px;max-width:36px;max-height:36px;flex-basis:36px}.education-detail h3{font-size:1rem}.education-detail p,.education-detail strong,.education-detail small{font-size:.88rem;line-height:1.45}}
+
+
+/* Standardise every organisation and university logo to the MUST logo dimensions */
+.company-logo{width:42px;height:42px;max-width:42px;max-height:42px;object-fit:contain;flex:0 0 42px;padding:3px;background:transparent;border-radius:0}
+.company-logo-link{display:inline-flex;width:42px;height:42px;flex:0 0 42px;align-items:center;justify-content:center}
+.company-logo-link .company-logo{width:42px;height:42px;max-width:42px;max-height:42px;flex:0 0 42px}
+@media(max-width:600px){
+  .company-logo,.company-logo-link,.company-logo-link .company-logo{width:36px;height:36px;max-width:36px;max-height:36px;flex-basis:36px}
+}
