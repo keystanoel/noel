@@ -58,3 +58,9 @@
 .header .brand-photo{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;flex:0 0 48px;border:1px solid #c6f36b;border-radius:50%;overflow:hidden}
 .header .brand-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:50%}
 @media(max-width:650px){.header .brand-photo{width:40px;height:40px;flex-basis:40px}}
+
+
+/* Keep the header portrait at the original N.K wordmark scale */
+.header .brand-photo{width:30px;height:30px;flex:0 0 30px;border:1px solid #c6f36b;border-radius:50%;overflow:hidden}
+.header .brand-photo img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+@media(max-width:650px){.header .brand-photo{width:30px;height:30px;flex-basis:30px}}
